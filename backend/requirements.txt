@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+python-multipart
+PyJWT
+tensorflow
+pillow
+numpy
+scipy
